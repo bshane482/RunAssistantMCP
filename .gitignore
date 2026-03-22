@@ -1,0 +1,19 @@
+# Environment files/keys
+.env
+
+# VSCode settings
+.vscode/
+
+# Pycache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+client/env/
+server/env/
+
+# Chainlit files
+client/.chainlit/
+client/chainlit.md

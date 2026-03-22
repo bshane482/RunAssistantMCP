@@ -1,0 +1,8 @@
+chainlit
+langchain
+langgraph
+langchain-mcp-adapters
+langchain-google-genai
+fastmcp
+fast-agent-mcp
+python-dotenv
